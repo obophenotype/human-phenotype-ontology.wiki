@@ -5,5 +5,12 @@ The HPO endeavours to provide an ontology to describe and annotate the phenotypi
 ## User Docs
  * [Nephrology](Nephrology)
 
+
+## Editor Docs
+  * [Editor Guide](Editor Guide})
+
+## Design Patterns
+
+
 ## Strategy Docs
   * [Past Medical History](Past Medical History)
