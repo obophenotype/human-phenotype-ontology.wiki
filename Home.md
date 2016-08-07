@@ -10,7 +10,7 @@ The HPO endeavours to provide an ontology to describe and annotate the phenotypi
   * [Editor-Guide](Editor-Guide)
 
 ## Design Patterns
-
+  * [Design-Patterns-for-Lab-Values](Design Patterns for Lab Values)
 
 ## Strategy Docs
   * [Past Medical History](Past Medical History)
