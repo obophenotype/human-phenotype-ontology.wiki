@@ -19,3 +19,7 @@ In a very broad sense, the medical phenotype of a patient includes the PMH, whic
 - Transfusions
 - Gynecologic and obstetric (women)
 - Psychiatric history
+
+
+## Typical terms we would like to express as a part of the PMH
+- indicate when a person was conceived using in vitro fertilization. 
