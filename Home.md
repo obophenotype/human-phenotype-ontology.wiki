@@ -6,3 +6,4 @@ The HPO endeavours to provide an ontology to describe and annotate the phenotypi
  * [Nephrology](Nephrology)
 
 ## Strategy Docs
+  * [Past Medical History](Past Medical History)
