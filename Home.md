@@ -4,6 +4,7 @@ The HPO endeavours to provide an ontology to describe and annotate the phenotypi
 
 ## User Docs
  * [Nephrology](Nephrology)
+ * [Immunology](Immunology)
 
 
 ## Editor Docs
