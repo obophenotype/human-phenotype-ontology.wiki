@@ -7,7 +7,7 @@ The HPO endeavours to provide an ontology to describe and annotate the phenotypi
 
 
 ## Editor Docs
-  * [Editor Guide](Editor Guide})
+  * [Editor-Guide](Editor-Guide})
 
 ## Design Patterns
 
