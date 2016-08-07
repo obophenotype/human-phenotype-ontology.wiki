@@ -1,3 +1,12 @@
-Welcome to the Human Phenotype Ontology wiki!
+# Welcome to the Human Phenotype Ontology wiki!
 
-This document contains some general comments and advice and guidelines that are being used to create new terms for the HPO.
+The HPO endeavours to provide an ontology to describe and annotate the phenotypic manifestations of human disease. The HPO provides classes (terms) that describe the individual manifestations of disease (signs, symptoms, laboratory measurements, imaging, etc.). This wiki is mainly intended for the HPO team and all those who would like to contribute to the HPO by suggesting new terms, providing bug reports, or developing disease annotations. The wiki contains general observations on long-term goals of the HPO project (which include deepening and expanding coverage of common diseases and cancer), as well as guidelines for text and computational definitions.
+
+## User Docs
+
+
+
+## Editor Docs
+
+
+## Strategy Docs
