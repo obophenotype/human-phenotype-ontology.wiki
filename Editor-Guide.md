@@ -4,7 +4,7 @@
 
 ## Editing environment
 
-1. Install Protege 5.0 or higher
+1. Install [Protege 5.0](http://protege.stanford.edu/) or higher.
 2. Ensure you have the Elk plugin (comes with the latest 5.0 release)
 3. Install any additional plugins from: http://wiki.geneontology.org/index.php/Ontology_editor_plugins
 
