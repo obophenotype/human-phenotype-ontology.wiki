@@ -5,7 +5,15 @@ A developmental defect resulting in complete obliteration of the lumen of a holl
 Here is the definition for atresia of the colon:
 ~~~
 A developmental defect resulting in complete obliteration of the lumen of the colon. 
-That is, there is an abnormal closure, or atresia of the tubular structure of the colon.
+That is, there is an abnormal closure, or atresia of the tubular structure of the 
+colon.
+~~~
+The corresponding logical definition is:
+~~~
+'has part' some 
+    (atretic
+     and ('inheres in' some colon)
+     and ('has modifier' some abnormal))
 ~~~
 
 ## Atrophy
