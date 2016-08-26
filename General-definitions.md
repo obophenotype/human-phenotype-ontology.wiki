@@ -4,7 +4,8 @@ Please try to use the following templates for definitions of terms such as Atrop
 A developmental defect resulting in complete obliteration of the lumen of a hollow (often tubular) organ.
 Here is the definition for atresia of the colon:
 ~~~
-A developmental defect resulting in complete obliteration of the lumen of the colon. That is, there is an abnormal closure, or atresia of the tubular structure of the colon.
+A developmental defect resulting in complete obliteration of the lumen of the colon. 
+That is, there is an abnormal closure, or atresia of the tubular structure of the colon.
 ~~~
 
 ## Atrophy
