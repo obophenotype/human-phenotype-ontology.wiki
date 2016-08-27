@@ -22,3 +22,11 @@ Here is the definition for the HPO term Brain atrophy:
 ~~~
 Partial or complete wasting (loss) of brain tissue that was once present.
 ~~~
+
+## Degeneration
+Degeneration is the deterioration of a tissue or an organ in which its function is diminished or its structure is impaired.
+
+## Atrophy vs. Degeneration
+Atrophy (nearly an opposite meaning of hypertrophy) is a decrease in size of an organ, tissue or cell, owing to a decrease in size of individual cells or a reduced number of cells in the affected organ or tissue. Atrophy usually refers to an acquired (and this is the meaning given in the HPO). Degeneration refers to a deterioration (gradual loss) of structure and function of organs, tissues, or cells. Since the HPO includes separate subhierarchies for morphology and function, we will encode "degeneration" as a morphological abnormality (since it is usually diagnosed histologically). If appropriate, associated functional anomalies need to be coded separately.
+
+
