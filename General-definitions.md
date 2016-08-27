@@ -29,4 +29,28 @@ Degeneration is the deterioration of a tissue or an organ in which its function 
 ## Atrophy vs. Degeneration
 Atrophy (nearly an opposite meaning of hypertrophy) is a decrease in size of an organ, tissue or cell, owing to a decrease in size of individual cells or a reduced number of cells in the affected organ or tissue. Atrophy usually refers to an acquired (and this is the meaning given in the HPO). Degeneration refers to a deterioration (gradual loss) of structure and function of organs, tissues, or cells. Since the HPO includes separate subhierarchies for morphology and function, we will encode "degeneration" as a morphological abnormality (since it is usually diagnosed histologically). If appropriate, associated functional anomalies need to be coded separately.
 
-
+## General definitions for organs
+In general, each of the organs should have one general term and one morphology and one physiology term. For instance
+~~~
+Abnormality of the digestive system
+'has part' some 
+    (quality
+     and ('inheres in part of' some 'cardiovascular system')
+     and ('has modifier' some abnormal))
+~~~
+and
+~~~
+Abnormality of digestive system morphology
+'has part' some 
+    (morphology
+     and ('inheres in part of' some 'digestive system')
+     and ('has modifier' some abnormal))
+~~~
+and
+~~~
+Abnormality of digestive system physiology
+'has part' some 
+    (functionality
+     and ('inheres in part of' some 'digestive system')
+     and ('has modifier' some abnormal))
+~~~
