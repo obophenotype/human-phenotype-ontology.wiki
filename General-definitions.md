@@ -1,5 +1,10 @@
 Please try to use the following templates for definitions of terms such as Atrophy of X that should be analogous for multiple organs. The template refers to the first sentence of the definition; if there are other particularities, they should be added after the first sentence.
 
+
+## Abscess
+Exmaple:
+A circumscribed area of pus or necrotic debris in lung parenchyma, which leads to a cavity, and after formation of bronchopulmonary fistula, can manifest as an air-fluid level inside the cavity.
+
 ## Atresia
 A developmental defect resulting in complete obliteration of the lumen of a hollow (often tubular) organ.
 Here is the definition for atresia of the colon:
