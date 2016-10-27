@@ -19,3 +19,4 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
 
 ## Strategy Docs
   * [Past Medical History](Past Medical History)
+  * [Craniofacial musings](Craniofacial musings)
