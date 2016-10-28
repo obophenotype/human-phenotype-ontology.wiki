@@ -34,6 +34,17 @@ Degeneration is the deterioration of a tissue or an organ in which its function 
 ## Atrophy vs. Degeneration
 Atrophy (nearly an opposite meaning of hypertrophy) is a decrease in size of an organ, tissue or cell, owing to a decrease in size of individual cells or a reduced number of cells in the affected organ or tissue. Atrophy usually refers to an acquired (and this is the meaning given in the HPO). Degeneration refers to a deterioration (gradual loss) of structure and function of organs, tissues, or cells. Since the HPO includes separate subhierarchies for morphology and function, we will encode "degeneration" as a morphological abnormality (since it is usually diagnosed histologically). If appropriate, associated functional anomalies need to be coded separately.
 
+##Dysgenesis
+Dysgenesis refers to defective development of an organ. It is thus not really specific as to what the morphological defect is, but it implies that the defect was present from the beginning. Defective or abnormal development of an organ. This description, although not very specific, is common in clinical usage and thus the HPO has corresponding terms.
+Dysgenesis of the cerebellar vermis is defined as Defective development of the vermis of cerebellum.
+```
+'has part' some 
+    (dysplastic
+     and ('inheres in' some 'cerebellar vermis')
+     and ('has modifier' some abnormal))
+```
+
+
 ## General definitions for organs
 In general, each of the organs should have one general term and one morphology and one physiology term. For instance
 ~~~
