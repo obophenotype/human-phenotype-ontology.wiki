@@ -21,8 +21,8 @@ The community uses the word "phenotype" with multiple meanings. THe HPO defines 
 A phenotype (better: phenotypic feature) is a component of a disease. HPO terms can be used to describe the set of phenotypic features that characterize a disease. For instance, if the disease is the common cold, then the phenotypes would be runny nose, fever, cough, fatigue, etc. Therefore, in the following description:
 ```
 a sepsis-like condition with intestinal pseudoobstruction, transient hypoglycemia, 
-cholestatic hepatitis, and transient renal failure (maximum plasma creatinine 132 μmol/L
- and urea 11 mmol/L at day 5 of life, which normalized on day 10).
+cholestatic hepatitis, and transient renal failure (maximum plasma creatinine 
+132 μmol/L and urea 11 mmol/L at day 5 of life, which normalized on day 10).
 ```
 We would conceptualize the "sepsis-like condition" as a disease, and would use HPO terms to describe
 
