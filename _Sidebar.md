@@ -1,0 +1,1 @@
+[Contact us](http://human-phenotype-ontology.github.io/contact.html)
