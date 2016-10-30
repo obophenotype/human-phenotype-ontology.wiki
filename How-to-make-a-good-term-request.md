@@ -1,7 +1,7 @@
 The following is intended to serve as a guide for anyone who would like to contribute to the HPO project by making new term requests.
 
 # Does the term you are looking for already exist?
-First, please look at the current HPO and check whether the term is already there. There are several online browsers that you can use, and it is also possible to use Protege.
+First, please look at the current HPO and check whether the term is already there. There are several online browsers that you can use, and it is also possible to use {Protege](http://protege.stanford.edu/).
 * [HPO Browser](http://compbio.charite.de/hpoweb/showterm?id=HP:0000118)
 * [European Bioinformatics Institute OLS Browser for HPO](https://www.ebi.ac.uk/ols/ontologies/hp)
 * [Ontobee Browser for HPO](http://www.ontobee.org/ontology/HP)
