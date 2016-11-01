@@ -17,7 +17,12 @@ If you find such a term, then make a term request SYNONYM Request: Please add "_
 If you find a description in a publication such as "Sparse eyebrows and eyelashes", note that the description is refering to two separate phenotypic features. The HPO would encode this using two different terms, _Sparse eyebrows_ and _Sparse eyelashes_. The idea is that one HPO term should refer to an "atomic" phenotypic abnormality rather than to a collection of abnormalities observed in an individual patient. Please "debundle" the description and proceed as described above.
 
 # The distinction between diseases and phenotypes
-The community uses the word "phenotype" with multiple meanings. The HPO defines a disease as an entity that has an etiology, a time course, a set of phenotypic features, a time course, and a characteristic response to treatments. 
+The community uses the word "phenotype" with multiple meanings. The HPO defines a **disease** as an entity that has all four of the following features:
+- an etiology (whether identified or as yet unknown)
+- a time course
+- a set of phenotypic features, and 
+- if treatments exist, there is a characteristic response to them
+
 A phenotype (better: phenotypic feature) is a component of a disease. HPO terms can be used to describe the set of phenotypic features that characterize a disease. For instance, if the disease is the common cold, then the phenotypes would be runny nose, fever, cough, fatigue, etc. Therefore, in the following description:
 ```
 a sepsis-like condition with intestinal pseudoobstruction, transient hypoglycemia, 
@@ -27,14 +32,9 @@ cholestatic hepatitis, and transient renal failure (maximum plasma creatinine
 We would conceptualize the "sepsis-like condition" as a disease, and would use HPO terms to describe
 
 1. intestinal pseudoobstruction
-
 2. transient hypoglycemia
-
 3. cholestatic hepatitis
-
 4. transient renal failure (or perhaps increased creatinine and increase BUN)
-
-
 
 # Anatomy of an HPO term
 Once you have convinced yourself that the item you need is not already present in the HPO, please provide us with the following information
