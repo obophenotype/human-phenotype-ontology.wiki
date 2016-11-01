@@ -39,11 +39,8 @@ We would conceptualize the "sepsis-like condition" as a disease, and would use H
 # Anatomy of an HPO term
 Once you have convinced yourself that the item you need is not already present in the HPO, please provide us with the following information
 
-1. Preferred Label: What is the name of the term? This should be the name most commonly used by the community.
-
-2. Synonyms. If you are aware of synonyms for you term, please include them in your term request.
-
-3. Definition. Please try to formulate a definition of your term that will be comprehensible to non-specialists.
-
-4. References. Please include a PubMed id if possible, so that other users of the HPO can find more information about your term.
-5. Parent term. If possible, please suggest where your new termshould be place within the existing ontology. It is sufficient to write the name of the term (i.e., you do not need to tell us the HPO ID, e.g., HP:1234567)
+1. **Preferred Label:** What is the name of the term? This should be the name most commonly used by the community.
+2. **Synonyms. **If you are aware of synonyms for you term, please include them in your term request.
+3. **Definition.** Please try to formulate a definition of your term that will be comprehensible to non-specialists.
+4. **References. **Please include a PubMed ID if possible, so that other users of the HPO can find more information about your term.
+5. **Parent term. **If possible, please suggest where your new term should be placed within the existing ontology. It is sufficient to write the name(s) of the parent term(s) (i.e., you do not need to tell us the HPO ID, e.g., HP:1234567)
