@@ -44,6 +44,18 @@ Dysgenesis of the cerebellar vermis is defined as Defective development of the v
      and ('has modifier' some abnormal))
 ```
 
+## Fibrosis
+For example, 
+Hepatic fibrosis (HP:0001395): The presence of excessive fibrous connective tissue in the liver. Fibrosis is a reparative or reactive process.
+```
+'has part' some 
+    ('increased amount'
+     and ('inheres in' some 
+        (fibrosis
+         and ('part of' some liver)))
+     and ('has modifier' some abnormal))
+```
+
 
 ## General definitions for organs
 In general, each of the organs should have one general term and one morphology and one physiology term. For instance
