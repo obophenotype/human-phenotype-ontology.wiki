@@ -15,6 +15,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
 
 ## Editor Docs
   * [Editor-Guide](Editor-Guide)
+ * [Layperson synonym annotation: Best practices](Layperson-synonym-annotation)
 
 ## Design Patterns
   * [General-rules-for-design-patterns](General-rules-for-design-patterns)
