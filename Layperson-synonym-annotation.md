@@ -1,8 +1,9 @@
-use has_exact_synonym and put the synonym
-
-the add an annotation to this assertion. this annotation must be hasSynonymType and the value must be the annotation property 'layperson term' (i.e. Don't write "layperson term",but choose the annotation property from the tab "Annotation Properties")
+Layperson synonyms are meant to be in plain language that can be understood by  the general public. We add these synonyms in the same way as we add all synonyms, except that we mark them as being layperson and use use has_exact_synonym. The following graphic shows what this should look like in Protege
 
 [[img/laypersonSynonym.png]]
 
+In order to mark the synonym as being layperson, we add an **hasSynonymType** annotation. The value must be the annotation property 'layperson term' (i.e. do not write the text "layperson term",but choose the annotation property from the tab "Annotation Properties"). The following graphic shows how to select this properly.
 
-Don't forget to put your name or ORCID as annotation database_cross_reference
+[[img/laypersonSynonymPanel.png]]
+
+Finally, don't forget to put your name or [ORCID](http://orcid.org) as annotation database_cross_reference.
