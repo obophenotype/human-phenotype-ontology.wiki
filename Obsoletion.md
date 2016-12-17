@@ -16,3 +16,5 @@ The procedure is (for term mergers)
 * Add the annotation 'replaced_by' and indicate the primary id of the other term
 * Consider adding a comment explaining the reason for the obsoletion
 * Add the annotation owl:deprecated with the literal value 'true' 
+
+The procedure for simple obsoletion is the same except one does not transfer information to any new term. Here it is important to write a comment that will tell users what other terms they may want to consider.
