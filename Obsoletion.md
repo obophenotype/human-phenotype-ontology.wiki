@@ -8,11 +8,11 @@ There are a few reasons that the HPO will make a term obsolete.
 A major concern with obsoleting a term is that external users may have used the term to annotate a patient, and if we just removed the term without a trace, then the external user would essentially loose information. We therefore do several things to help external users, and we only obsolete a term if absolutely necessary. Term obsoletion was commonly required in the early years of the HPO project, but as the quality has grown, it is only rarely necessary now (a handful of times in 2016, for instance).
 
 The procedure is (for term mergers)
-1. Take the id of the term that is to be obsoleted, and add is as 'has_alt_id' to the other term
-1. Add the label of the term that is to be obsoleted as a synonym (usually exact synonym) to the other term
-1. Transfer any other relevant information including especially alt ids, useful comments, database xrefs
-1. Transfer any subclasses of the term to be obsoleted to the new class
-1. Remove information such as logical definitions that does not need to be retained
-1. Add the annotation 'replaced_by' and indicate the primary id of the other term
-1. Consider adding a comment explaining the reason for the obsoletion
-1. Add the annotation owl:deprecated with the literal value true 
+* Take the id of the term that is to be obsoleted, and add is as 'has_alt_id' to the other term
+* Add the label of the term that is to be obsoleted as a synonym (usually exact synonym) to the other term
+* Transfer any other relevant information including especially alt ids, useful comments, database xrefs
+* Transfer any subclasses of the term to be obsoleted to the new class
+* Remove information such as logical definitions that does not need to be retained
+* Add the annotation 'replaced_by' and indicate the primary id of the other term
+* Consider adding a comment explaining the reason for the obsoletion
+* Add the annotation owl:deprecated with the literal value 'true' 
