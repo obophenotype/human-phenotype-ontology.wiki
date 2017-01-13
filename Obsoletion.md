@@ -13,7 +13,7 @@ The procedure is (for term mergers)
 * Transfer any other relevant information including especially alt ids, useful comments, database xrefs
 * Transfer any subclasses of the term to be obsoleted to the new class
 * Remove information such as logical definitions that does not need to be retained
-* Add the annotation 'replaced_by' and indicate the primary id of the other term
+* Add the annotation 'term replaced by' and indicate the primary id of the other term
 * Consider adding a comment explaining the reason for the obsoletion
 * Add the annotation owl:deprecated with the literal value 'true' 
 
