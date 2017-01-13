@@ -1,0 +1,1 @@
+For term labels with numerical parts, e.g., 10th, 11th, 12th, editors should enusure that there are the synonyms tenth, eleventh, twelfth (etc.)
