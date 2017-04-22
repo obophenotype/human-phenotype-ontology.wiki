@@ -20,6 +20,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Term Obsoletion](Obsoletion)
  * [Numerical synonyms](Numerical synonyms)
  * [Release pipeline](Release pipeline)
+ * [Annotations](Annotations)
 
 ## Design Patterns
   * [General-rules-for-design-patterns](General-rules-for-design-patterns)
