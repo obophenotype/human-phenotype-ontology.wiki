@@ -4,6 +4,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
 
 ## User Docs
  * [How to make a good term request](How-to-make-a-good-term-request)
+ * [What makes up a good HPO term?](What makes up a good HPO term?)
  * [General definitions](General-definitions)
  * [Bundled terms](Bundled terms)
  * [Immunology](Immunology)
