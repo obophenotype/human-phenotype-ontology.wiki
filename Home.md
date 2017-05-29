@@ -10,6 +10,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Immunology](Immunology)
  * [Nephrology](Nephrology)
  * [Neurology](Neurology)
+ * [Skeletal](Skeletal)
  * [Ophthalmology](Ophthalmology)
  * [Assays](Assays)
  * [Downloadable files](Downloadable files)
