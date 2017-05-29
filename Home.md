@@ -13,7 +13,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Skeletal](Skeletal)
  * [Ophthalmology](Ophthalmology)
  * [Assays](Assays)
- * [Downloadable files](Downloadable files)
+ * [Downloadable files](Downloadable-files)
 
 
 ## Editor Docs
