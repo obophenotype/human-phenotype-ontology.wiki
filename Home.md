@@ -28,6 +28,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
   * [General-rules-for-design-patterns](General-rules-for-design-patterns)
   * [Design Patterns for Lab Values](Design-Patterns-for-Lab-Values)
   * [Movement](Movement)
+  * [Spectra and subclasses](Spectrums-and-subclasses)
 
 ## Strategy Docs
   * [Past Medical History](Past Medical History)
