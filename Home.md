@@ -30,6 +30,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
   * [Movement](Movement)
   * [Spectra and subclasses](Spectrums-and-subclasses)
   * [Restrictions for phenotype logical definitions](Restriction)
+  * [Terms with identical logical definitions](IdenticalDefinition)
 
 ## Strategy Docs
   * [Past Medical History](Past Medical History)
