@@ -29,7 +29,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
   * [Design Patterns for Lab Values](Design-Patterns-for-Lab-Values)
   * [Movement](Movement)
   * [Spectra and subclasses](Spectrums-and-subclasses)
-  * [Restrictions for phenotype logical definitions](Restrictions)
+  * [Restrictions for phenotype logical definitions](Restriction)
 
 ## Strategy Docs
   * [Past Medical History](Past Medical History)
