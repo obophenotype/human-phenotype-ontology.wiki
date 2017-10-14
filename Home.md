@@ -23,6 +23,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Numerical synonyms](Numerical-synonyms)
  * [Release pipeline](Release-pipeline)
  * [Annotations](Annotations)
+ * [Keeping the OWL Top Level Clean](OWLTopLevel)
 
 ## Design Patterns
   * [General-rules-for-design-patterns](General-rules-for-design-patterns)
