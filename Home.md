@@ -17,13 +17,14 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
 
 
 ## Editor Docs
- * [Editor-Guide](Editor-Guide)
+ * [Editor Guide](Editor-Guide)
  * [Layperson synonym annotation: Best practices](Layperson-synonym-annotation)
  * [Term Obsoletion](Obsoletion)
  * [Numerical synonyms](Numerical-synonyms)
  * [Release pipeline](Release-pipeline)
  * [Annotations](Annotations)
  * [Keeping the OWL Top Level Clean](OWLTopLevel)
+ * [Running the Makefile](hpOboMakefile)
 
 ## Design Patterns
   * [General-rules-for-design-patterns](General-rules-for-design-patterns)
