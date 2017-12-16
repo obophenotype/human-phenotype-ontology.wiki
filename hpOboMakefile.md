@@ -1,6 +1,6 @@
 # Running the Makefile
 
-THe travis job runs the makefile in ```src/ontology``` each time a Git commit is made. It can be useful to run the makefile locally to decipher error messages. To do so, we will need to install [owltools](https://github.com/owlcollab/owltools).
+The travis job runs the makefile in ```src/ontology``` each time a Git commit is made. It can be useful to run the makefile locally to decipher error messages. To do so, we will need to install [owltools](https://github.com/owlcollab/owltools).
 
 ```
 $ git clone https://github.com/owlcollab/owltools.git
@@ -19,4 +19,8 @@ $ cd OWLTools-Runner/bin/
 $ chmod +x owltools
 ```
 
-
+The following error message
+```
+[Fatal Error] :1:1: Content is not allowed in prolog.
+```
+probably indicates an error in the OBO parser.
