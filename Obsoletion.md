@@ -18,3 +18,28 @@ The procedure is (for term mergers)
 * Add the annotation owl:deprecated with the literal value 'true' 
 
 The procedure for simple obsoletion is the same except one does not transfer information to any new term. Here it is important to write a comment that will tell users what other terms they may want to consider.
+
+## alt ids
+Please note that obsolete terms cannot have alt_ids, since this will cause obscure error messages. Please use the
+``term replaced by`` annotation, and remove definitions, synonyms, and anything else. Remember, if the term is obsolete, it should not be associated with any more information than the fact that it is obsolete and what it was replaced by!
+```
+Exception in thread "main" java.lang.IllegalArgumentException: character to be escaped is missing
+    at java.util.regex.Matcher.appendReplacement(Matcher.java:809)
+    at org.monarchinitiative.phenol.io.obo.OboEscapeUtils.unescapeImpl(OboEscapeUtils.java:67)
+    at org.monarchinitiative.phenol.io.obo.OboEscapeUtils.unescape(OboEscapeUtils.java:56)
+    at org.monarchinitiative.phenol.io.obo.OboParserListener.exitKeyValueGeneric(OboParserListener.java:464)
+    at de.charite.compbio.ontolib.io.obo.parser.Antlr4OboParser$KeyValueGenericContext.exitRule(Antlr4OboParser.java:3002)
+    at org.antlr.v4.runtime.Parser.triggerExitRuleEvent(Parser.java:408)
+    at org.antlr.v4.runtime.Parser.exitRule(Parser.java:642)
+    at de.charite.compbio.ontolib.io.obo.parser.Antlr4OboParser.oboFile(Antlr4OboParser.java:214)
+    at org.monarchinitiative.phenol.io.obo.OboParser.parseInputStream(OboParser.java:119)
+    at org.monarchinitiative.phenol.io.obo.OboParser.parseFile(OboParser.java:71)
+    at org.monarchinitiative.phenol.io.obo.OboImmutableOntologyLoader.load(OboImmutableOntologyLoader.java:100)
+    at org.monarchinitiative.phenol.io.obo.hpo.HpoOboParser.parse(HpoOboParser.java:75)
+    at org.monarchinitiative.hpoworkbench.io.HPOParser.parse(HPOParser.java:32)
+    at org.monarchinitiative.hpoworkbench.io.HPOParser.<init>(HPOParser.java:21)
+    at org.monarchinitiative.hpoworkbench.cmd.HpoStatsCommand.inputHPOdata(HpoStatsCommand.java:85)
+    at org.monarchinitiative.hpoworkbench.cmd.HpoStatsCommand.<init>(HpoStatsCommand.java:54)
+    at org.monarchinitiative.hpoworkbench.io.Commandline.<init>(Commandline.java:106)
+    at org.monarchinitiative.hpoworkbench.HpoWorkbench.main(HpoWorkbench.java:17)
+```
