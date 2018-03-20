@@ -1,5 +1,5 @@
 First step:
-- Mark will export the classes from OMSLog in a csv file
+- Mark exported the classes from OMSLog in a csv file
 - Nicole will map OMSlog terms to HPO
 
 Old/Relevant documents:
