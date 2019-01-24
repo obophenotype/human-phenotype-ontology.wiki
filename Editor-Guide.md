@@ -12,6 +12,7 @@
 Especially
 1. The Term Metadata editor plugin (Alpha), to be found at: http://wiki.geneontology.org/index.php/Ontology_editor_plugins
 2. The obsolescence plugin  (see http://wiki.geneontology.org/index.php/Ontology_editor_plugins; note the plugin is called org.nescent.protege.obo-actions.jar).
+(Note--these plugins are not great and use is not mandatory)
 
 
 
@@ -49,6 +50,9 @@ http://purl.obolibrary.org/obo/HP_0011531
 Protege should then remember your last used ID on the computer you are currently using for next time, though you should double check.
 
 (You can ignore this if you do not intend to create new classes)
+
+Finally,  go to “New Entities Metadata” and set "http://www.geneontology.org/formats/oboInOwl#created_by”. This will
+ensure that we are all using the same tag to get credit for making new terms.
 
 Get Jim's awesome obsolescence plugin here:
 https://github.com/balhoff/obo-actions/downloads
