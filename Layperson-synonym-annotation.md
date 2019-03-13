@@ -1,4 +1,4 @@
-Layperson synonyms are meant to be in plain language that can be understood by  the general public. We add these synonyms in the same way as we add all synonyms, except that we mark them as being layperson and use use has_exact_synonym. The following graphic shows what this should look like in Protege
+Layperson synonyms are meant to be in plain language that can be understood by  the general public. We add these synonyms in the same way as we add all synonyms, except that we mark them as being layperson and use has_exact_synonym. The following graphic shows what this should look like in Protege
 
 [[img/laypersonSynonym.png]]
 
