@@ -1,5 +1,3 @@
-# Embedding images in GitHub Wiki 
-
 Adding images to GitHub wikis is not as straight forward as other wikis, but the use of images is very helpful for instruction. 
 
 **URL:** Github provides a simple way to add an image _if_ your image is a URL. Simply navigate to the 'edit' page and click on the image link in the GitHub toolbar and add the URL link. 
