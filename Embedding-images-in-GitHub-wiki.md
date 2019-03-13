@@ -3,7 +3,7 @@ Adding images to GitHub wikis is not as straight forward as other wikis, but the
 **URL:** Github provides a simple way to add an image _if_ your image is a URL. Simply navigate to the 'edit' page and click on the image link in the GitHub toolbar and add the URL link. 
 
 
-**Local Image** However, if your image is on your local machine, you must take a few additional steps.
+**Local Image:** However, if your image is on your local machine, you must take a few additional steps.
 1. Clone your repo's wiki repo (i.e., https://github.com/obophenotype/human-phenotype-ontology.wiki.git) which is found on every page of the wiki. 
  [[img/clonewikirepo.png]]
 
