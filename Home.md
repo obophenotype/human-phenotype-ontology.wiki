@@ -20,6 +20,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Embedding images in GitHub Wiki](https://github.com/obophenotype/human-phenotype-ontology/wiki/Embedding-images-in-GitHub-wiki)
  * [Editor Guide](Editor-Guide)
  * [Layperson synonym annotation: Best practices](Layperson-synonym-annotation)
+ * [Abbreviation synonym annotation](https://github.com/obophenotype/human-phenotype-ontology/wiki/Abbreviation-synonym-annotation)
  * [Term Obsoletion](Obsoletion)
  * [Numerical synonyms](Numerical-synonyms)
  * [Release pipeline](Release-pipeline)
