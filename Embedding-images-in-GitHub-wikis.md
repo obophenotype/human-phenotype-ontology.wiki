@@ -1,4 +1,4 @@
-Embedding images in GitHub Wikis# 
+# Embedding images in GitHub Wikis# 
 
 Adding images to GitHub wikis is not as straight forward as other wikis, but the use of images is very helpful for instruction. 
 
@@ -14,4 +14,4 @@ Adding images to GitHub wikis is not as straight forward as other wikis, but the
 
 1. Commit and push back to the repo
 
-1. Navigate to the 'edit' page of the page you wish to edit.  In the edit box add <[[img/nameoffile.png]]> where you want the file to appear.
+1. Navigate to the 'edit' page of the page you wish to edit.  In the edit box add `[[img/nameoffile.png]]`  where you want the file to appear.
