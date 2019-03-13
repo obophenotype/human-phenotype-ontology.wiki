@@ -3,5 +3,17 @@ Many terms used in clinical, research, and in the general public have common use
 The method for creating these annotations is very similar to [Layperson synonym annotations](https://github.com/obophenotype/human-phenotype-ontology/wiki/Layperson-synonym-annotation).
 
 [[img/AbbreviationAnnotation.png]]
+ 
+1. Click Annotations '+' in the Class Annotations window, then scroll through the left panel select 'has_exact_synonym', and in the write panel write the new abbreviation synonym (make sure you are on the 'Literal' tab. [[img/Abbreviation1.png]]
 
-Above is a graphic for how to annotate the abbreviation synonym.  First, we add a new Annotation for has_exact_synonym. In order to mark the synonym as an abbreviation, we add hasSynonymType annotation.  The value must be the annotation property 'abbreviation' through the "Annotation Properties" window. The following graphic shows how to select this properly. 
+1. On the newly created synonym annotation, click the '@' symbol to designate what type of synonym was created. [[img/Abbreviation2.png]]
+
+1. In the new window, click the '+' symbol at the top of the box. [[img/Abbreviation3.png]]
+
+1. In the left-hand panel, scroll to 'has_synonym_type' [[img/Abbreviation4.png]]
+
+1. In the right-hand panel, select 'Entity IRI' tab [[img/Abbreviation5.png]]
+
+1. Then select the 'Annotation Properties' tab, scroll down to the 'synonym_type_property', select 'abbreviation' below that property. [[img/Abbreviation6.png]]
+
+1. Click 'OK' and you are done!
