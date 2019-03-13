@@ -17,6 +17,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
 
 
 ## Editor Docs
+ * [Embedding Images](Embedding images in GitHub wiki)
  * [Editor Guide](Editor-Guide)
  * [Layperson synonym annotation: Best practices](Layperson-synonym-annotation)
  * [Term Obsoletion](Obsoletion)
