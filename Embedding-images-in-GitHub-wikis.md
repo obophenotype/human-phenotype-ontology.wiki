@@ -6,7 +6,7 @@ Adding images to GitHub wikis is not as straight forward as other wikis, but the
 
 
 **Local Image** However, if your image is on your local machine, you must take a few additional steps.
-1. From the repo Wiki landing page, clone the HPO wiki (https://github.com/obophenotype/human-phenotype-ontology.wiki.git) 
+1. Clone your repo's wiki repo (i.e., https://github.com/obophenotype/human-phenotype-ontology.wiki.git) which is found on every page of the wiki.
 
 1. Move your file to the img/ directory in the newly cloned human-phenotype-ontology.wiki.
 
