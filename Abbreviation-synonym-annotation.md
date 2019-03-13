@@ -3,4 +3,4 @@ Many terms used in clinical, research, and in the general public have common use
 The method for creating these annotations is very similar to [Layperson synonym annotations](https://github.com/obophenotype/human-phenotype-ontology/wiki/Layperson-synonym-annotation).
 
 [[/Users/carmol/Desktop/AbbreviationAnnotation.png]]
-![](https://help.github.com/en/articles/editing-wiki-content#adding-images)
+![Type](https://help.github.com/en/articles/editing-wiki-content#adding-images)
