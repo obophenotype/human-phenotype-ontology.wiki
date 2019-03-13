@@ -14,6 +14,6 @@ The method for creating these annotations is very similar to [Layperson synonym 
 
 1. In the right-hand panel, select 'Entity IRI' tab [[img/Abbreviation5.png]]
 
-1. Then select the 'Annotation Properties' tab, scroll down to the 'synonym_type_property', select 'abbreviation' below that property. [[img/Abbreviation6.png]]
+1. Then select the 'Annotation Properties' tab (on the right), scroll down to the 'synonym_type_property', select 'abbreviation' below that property. [[img/Abbreviation6.png]]
 
 1. Click 'OK' and you are done!
