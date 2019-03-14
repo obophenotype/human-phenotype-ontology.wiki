@@ -9,10 +9,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Bundled terms](Bundled-terms)
  * [Topic Specific Rules](https://github.com/obophenotype/human-phenotype-ontology/wiki/Topic-Specific-Rules)
  * [Neurology-Needs to go where ever patternization stuff goes](Neurology)
- * [Skeletal](Skeletal)
- * [Ophthalmology](Ophthalmology)
- * [Assays](Assays)
-
+ 
 
 
 ## Editor Docs
