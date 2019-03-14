@@ -1,6 +1,1 @@
-After revising annotations with the Table editor, go to the 
-
-```
-hpo-annotation-data/rare-diseases
-make -C misc
-```
+This repository is for HPO Ontology terms. Occasionally, term requests will also include information about disease annotations. In this case, we recommend curators use [PhenoteFX](https://github.com/monarch-initiative/PhenoteFX) to perform the annotations. There is a separate [repository](https://github.com/monarch-initiative/hpo-annotation-data) for the HPO annotation data.
