@@ -47,12 +47,11 @@ Exception in thread "main" java.lang.IllegalArgumentException: character to be e
 ## Obsoleting without losing information
 If two terms are identified that are actually synonymous and they are merged, this does not cause downstream difficulties. However, if we decide the obsolete terms such as ``Congenital neutropenia`` it can lose information
 if this term is being used to annotate patient data (instead of ``Neutropenia`` with the time point recorded as a modifier or a timestamp). 
-    1. We can't easily request a **timely re-annotation** of the patient as the data-analyist-to-data-provider path is very long.
 
-    2. There is no **information-preserving** automated replaced-by strategy. In that case, the replace by annotation refers to a class that does not the contain the onset information.
+The problem is that we can't easily request a **timely re-annotation** of patients that external projects have
+annotated with the "bad" term, since the data-analyist-to-data-provider path is very long. Also, there is no **information-preserving** automated replaced-by strategy. In that case, the replace by annotation refers to a class that does not the contain the onset information.
 
-Therefore, if the decision is made that a term like this needs to be obsoleted,
+**Therefore**, if the decision is made that a term like this needs to be obsoleted,
 
-    * Classes will be marked as soon-to-be-obsoleted and will be obsoleted after a period of 1-2 years
-
-    * Consider finding a way to obsolete in a computer-interpretable way, such that it is possible to automatically replace the annotation to "congenital neutropenia" with an annotation to "neutropenia" with onset modifier "congenital"
+* Classes will be marked as soon-to-be-obsoleted and will be obsoleted after a period of 1-2 years.
+* Consider finding a way to obsolete in a computer-interpretable way, such that it is possible to automatically replace the annotation to "congenital neutropenia" with an annotation to "neutropenia" with onset modifier "congenital".
