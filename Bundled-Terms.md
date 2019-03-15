@@ -1,4 +1,7 @@
-Te following definition of "bundled terms" was taken verbatim from the wonderful introductory article to the Elements of Morphology series [Elements of Morphology: Introduction](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2774524/).
+The HPO, in general, avoids bundled terms, although exceptions are made for practical reasons if terms are in very common use in the community and not to use the term would make it difficult to annotate patients. As an example, instead of a term such as "Large and bush eyebrows", the HPO would favor two terms, "Large eyebrows" and "Bushy eyebrows", and patients or diseases with this attribute would be annotated by both terms.
+
+The following definition of "bundled terms" was taken verbatim from the wonderful introductory article to the Elements of Morphology series [Elements of Morphology: Introduction (PMID: 19127575
+)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2774524/).
 
 ```
 Bundling is a word we have used to describe a term that represents 
@@ -15,4 +18,3 @@ the utility of the bundled term outweighed the potential pitfalls of
 bundling. If a term is considered to be bundled, this is mentioned 
 in the definition and the individual components are indicated in the description.
 ```
-The HPO in general avoids bundled terms, although exceptions are made for practical reasons if terms are in very common use in the community and not to use the term would make it difficult to annotate patients. As an example, instead of a term such as "Large and bush eyebrows", the HPO would favor two terms, "Large eyebrows" and "Bushy eyebrows", and patients or diseases with this attribute would be annotated by both terms.
