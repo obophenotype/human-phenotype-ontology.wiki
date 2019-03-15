@@ -32,7 +32,3 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
   * [Spectra and subclasses](Spectrums-and-subclasses)
   * [Restrictions for phenotype logical definitions](Restriction)
   * [Terms with identical logical definitions](IdenticalDefinition)
-
-## Strategy Docs
-  * [Past Medical History](https://github.com/obophenotype/human-phenotype-ontology/wiki/Past-Medical-History)
-  * [Craniofacial musings](Craniofacial---proposed-changes)
