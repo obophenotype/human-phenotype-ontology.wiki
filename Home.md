@@ -8,7 +8,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [General definitions-Needs to go where ever patternization stuff goes](General-definitions)
  * [Bundled terms](Bundled-terms)
  * [Topic Specific Rules](https://github.com/obophenotype/human-phenotype-ontology/wiki/Topic-Specific-Rules)
- * [Neurology-Needs to go where ever patternization stuff goes](Neurology)
+ * [Neurology-Needs to go where ever patternization stuff goes](https://github.com/obophenotype/human-phenotype-ontology/wiki/Neurology-(needs-to-go-where-ever-patternization-docs-go))
  
 
 
