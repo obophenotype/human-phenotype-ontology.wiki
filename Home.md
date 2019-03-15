@@ -34,5 +34,5 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
   * [Terms with identical logical definitions](IdenticalDefinition)
 
 ## Strategy Docs
-  * [Past Medical History](Past Medical History)
+  * [Past Medical History](https://github.com/obophenotype/human-phenotype-ontology/wiki/Past-Medical-History)
   * [Craniofacial musings](Craniofacial---proposed-changes)
