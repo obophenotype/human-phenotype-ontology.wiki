@@ -35,7 +35,7 @@ A word of caution about protege auto-id functionality. Protege will allow reuse 
 
 [[img/IDrange2.png]]
 
-4. Find the last used ID in your range, e.g. HP_00400008.
+4. Find the last used ID in your range, e.g. HP_0400008.
 5. Go to Protege->Preferences, and click the New Entities tab. Set Protege to the next unused ID in your range (e.g., "HP_00400009") rather than the beginning of the range.  
 
 [[img/IDrange3.png]]
