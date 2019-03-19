@@ -198,7 +198,7 @@ You should see the class crossed out after you do this.
 
 ### SEARCHING BY URI
 ----------------
-_**Note - this no longer applies in newer versions of Protege (ie Protege 5.0 and up)**_
+_**Note - this no longer applies in newer versions of Protege (ie Protege 5.0 and up)**_  
 To view IDs instead of labels:  
 View -> Render by name (rdf: id)  
 search for ID  
