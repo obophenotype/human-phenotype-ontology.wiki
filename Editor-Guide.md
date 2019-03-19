@@ -6,8 +6,8 @@
 
 1. Install [Protege 5.2](http://protege.stanford.edu/) or higher.
 2. Install any additional plugins from: http://wiki.geneontology.org/index.php/Ontology_editor_plugins 
-3. Install the Elk plugin from https://github.com/liveontologies/elk-reasoner/releases
-(Put the plugin into the Protege/plugins directory)
+3. Install the Elk plugin from [https://github.com/liveontologies/elk-reasoner/wiki/GettingElk](https://github.com/liveontologies/elk-reasoner/wiki/GettingElk)
+(Put the plugin into the Protege/plugins directory, see instructions below.)
 
 Especially
 1. The Term Metadata editor plugin (Alpha), to be found at: http://wiki.geneontology.org/index.php/Ontology_editor_plugins
