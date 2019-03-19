@@ -25,10 +25,11 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Keeping the OWL Top Level Clean](OWLTopLevel)
  * [Running the Makefile](hpOboMakefile)
 
-## Design Patterns
+## Design Patterns and logical definitions
   * [General-rules-for-design-patterns](General-rules-for-design-patterns)
   * [Design Patterns for Lab Values](Design-Patterns-for-Lab-Values)
   * [Movement](Movement)
   * [Spectra and subclasses](Spectrums-and-subclasses)
+  * [Protege and label-based editing (PATO:quality vs BFO:quality)](Protege-and-label-based-editing-(PATO:quality-vs-BFO:quality))
   * [Restrictions for phenotype logical definitions](Restriction)
   * [Terms with identical logical definitions](IdenticalDefinition)
