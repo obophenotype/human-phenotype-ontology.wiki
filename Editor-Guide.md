@@ -166,12 +166,12 @@ i.e., the problem was a non UTF8 dash right before the word "amino". Remove the 
 * Note that "id" (e.g., HP:0001234) and "has_obo_namespace" (human_phenotype) were added automatically by the OBO to OWL conversion and are not required for new terms.
 
 
-## Closing Issues with Commit Messages.
-This is the preferred way to commit a new term.
-See the [GitHub help pages for this] (https://help.github.com/articles/closing-issues-via-commit-messages/).
+## Closing Issues with Commit Messages
+This is the preferred way to commit a new term.  
+See the [GitHub help pages for this](https://help.github.com/articles/closing-issues-via-commit-messages/).
 To close and commit terms that relate to issue #608, for instance, create the terms and save them to file.
 git add -u .
-git commit -m"This closes #608"
+git commit -m "This closes #608"
 git push
 
 
