@@ -75,14 +75,14 @@ To add plugins to Protege, navigate to the application, open the application con
 
 ### Elk reasoner
 
-Get Elk here:
-http://code.google.com/p/elk-reasoner/downloads/list
-perform same operation as above to install.
+Installing ELK:
 
-
-
-See instructions here:
-https://code.google.com/p/phenotype-ontologies/source/checkout
+1) Go to the [ELK pages](https://github.com/liveontologies/elk-reasoner/wiki/GettingElk)
+2) Scroll down and click on **Protege Plugin latest build**
+3) When downloaded, unzip and copy puli and elk jars (two .jar files) in the unpacked directory.
+4) Paste these files in your Protege plugin directory. This is in one of two locations:  
+  * ~/.Protege/plugins (note this is usually hidden from finder, but you can see it in the terminal) or
+  * Go to Protege in **Applications** (Finder), right click, 'Show package contents' -> Java -> plugins
 
 
 
