@@ -40,6 +40,8 @@ A word of caution about protege auto-id functionality. Protege will allow reuse 
 
 [[img/IDrange3.png]]
 
+[[img/IDrange4.png]]
+
 5. To do so (assuming you are using Protege 5), go to Protege->Preferences window and find the "New Entities" tab. The following settings are correct:
  * Start with "**Specified URI**": http://purl.obolibrary.org/obo/
  * Followed by "/"
@@ -49,8 +51,6 @@ A word of caution about protege auto-id functionality. Protege will allow reuse 
  * Finally, tick the box "remember last ID between Protege sessions"
 
 For instance, Melissa's range is 0400000-0409999  
-
-[[img/IDrange4.png]]
 
 Note that you can use ctrl-U to see the IRI of the current entity. If you click on "show full IRI", you should see something like this:
 http://purl.obolibrary.org/obo/HP_0011531  
