@@ -247,7 +247,7 @@ Sometimes you may wish to reference a class from another ontology in the context
 
 5. Do a Diff to make sure you are saving in the proper file format.
 
-*6. Advanced editors with Owltools - run "make imports", for example, make imports/uberon_import.owl  in the CL ontology directory. This will pull in the closure and add the metadata.
+6. Advanced editors with Owltools - run "make imports", for example, make imports/uberon_import.owl  in the CL ontology directory. This will pull in the closure and add the metadata.
 
 ## CHECKLIST
 ---------
