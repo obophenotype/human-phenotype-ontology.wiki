@@ -90,7 +90,7 @@ https://code.google.com/p/phenotype-ontologies/source/checkout
 
 ### Always start by doing:
 
-Email google group at phenotype-ontology-editors@googlegroups.com to lock the files
+Email google group at HPO-editors@googlegroups.com to lock the files
 Example [LOCKING] hp-edit..owl for editing
 
 ~~~
@@ -103,17 +103,17 @@ NOTE: If you get an error in the opening that says "org.xml.sax.SAXParseExceptio
 
 Switch on the Elk reasoner (see how to get plugins above). If you are making changes, be sure to synchronize the reasoner.
 
-### Edit the ontology in protege:
+### Edit the ontology in Protege:
 
-Find parent term in Protege by searching (at top of screen)
-Double check that term is not already there
-Add subclass
-Add label (URI should be auto-generated)
-Under annotations, add definition, click OK
-Annotation on definition (see below)
-database_cross_reference
-GOC:initials
-Under annotations, add synonyms, if necessary (has_exact_synonym, etc)
+1. Find parent term in Protege by searching in the search box (at top of screen)
+1. Double check that term is not already there
+1. Add subclass
+1. Add label (URI should be auto-generated)
+1. Under annotations, add definition, click OK
+1. Annotation on definition (see below)
+1. database_cross_reference
+1. dbxref: Your ORCID (if you do not have an ORCID, sign up here: [https://orcid.org/](https://orcid.org/))
+1. Under annotations, add synonyms, if necessary (has_exact_synonym, etc). If applicable, mark the synonyms as an [abbreviation](https://github.com/obophenotype/human-phenotype-ontology/wiki/Abbreviation-synonym-annotation) or [layperson term](https://github.com/obophenotype/human-phenotype-ontology/wiki/Layperson-synonym-annotation).
 
 ### Save
 
@@ -155,20 +155,20 @@ i.e., the problem was a non UTF8 dash right before the word "amino". Remove the 
 
 ## CREATING NEW TERMS (Checklist)
 
-* In general, the term should be announced on the github tracker prior to creation of new term
+* In general, the term should be announced on the GitHub tracker prior to creation of new term
 * Make sure the Protege reasoner (Elk) is active to investigate any unforeseen and unintended logical inferences
 * Most terms should have the following items added
 ** Label
-** Definition (english-language). This should be extended by database_cross_reference (e.g., PMID:123 to provide additional information)
-** Comment. This is optional but can be used to provide additional information about the term such as diseases that are characterised by the feature or diagnostic methods that can be used to demonstrated the feature
-** database_cross_reference. Indicate an item in another database that is equivalent to this HPPO term. FOr instance, MeSH:D058529. We can add a label (e.g., "Single umbilical artery") by the "Annotations" button.
-** If possible, add relevant synonyms. Use "has_exact_synonym" for true synonyms (prefereed). If needed, use has_related_synonym for words/phrases that are not 100% identical in meaning but are likely to be confused with the main term.
+** Definition (english-language). This should be extended by database_cross_reference (e.g., PMID:123 to provide additional information. _Note, there should be no spaces in the PMID._)
+** Comment. This is optional but can be used to provide additional information about the term such as diseases that are characterized by the feature or diagnostic methods that can be used to demonstrated the feature
+** database_cross_reference. Indicate an item in another database that is equivalent to this HPPO term. For instance, MeSH:D058529. We can add a label (e.g., "Single umbilical artery") by the "Annotations" button.
+** If possible, add relevant synonyms. Use "has_exact_synonym" for true synonyms (preferred). If needed, use has_related_synonym for words/phrases that are not 100% identical in meaning but are likely to be confused with the main term.
 * Note that "id" (e.g., HP:0001234) and "has_obo_namespace" (human_phenotype) were added automatically by the OBO to OWL conversion and are not required for new terms.
 
 
-##Closing Issues with Commit Messages.
-This is the prefered way to commit a new term.
-See the [github help pages for this] (https://help.github.com/articles/closing-issues-via-commit-messages/).
+## Closing Issues with Commit Messages.
+This is the preferred way to commit a new term.
+See the [GitHub help pages for this] (https://help.github.com/articles/closing-issues-via-commit-messages/).
 To close and commit terms that relate to issue #608, for instance, create the terms and save them to file.
 git add -u .
 git commit -m"This closes #608"
@@ -178,7 +178,7 @@ git push
 ## OBSOLETING
 ---------------
 
-!!! YOU NEED THE OBSOLESCENCE PLUGIN!!!! (https://github.com/balhoff/obo-actions/downloads)
+!!! YOU NEED THE OBSOLESCENCE PLUGIN!!!! [https://github.com/balhoff/obo-actions/downloads](https://github.com/balhoff/obo-actions/downloads)
 
 1. Find the  class you wish to obsolete, and compare it with the class you wish to replace (or consider) it with. You need to check that both the text definition and the logical axioms have the same intent, and that nothing desired is lost in the obsolescence.
 
@@ -198,13 +198,14 @@ You should see the class crossed out after you do this.
 
 ### SEARCHING BY URI
 ----------------
-To view IDs instead of labels:
-View -> Render by name (rdf: id)
-search for ID
-View -> Render by label
-click on parent in description
-click back button to get back to your term
-(stupid, eh?)
+_**Note - this no longer applies in newer versions of Protege (ie Protege 5.0 and up)**_
+To view IDs instead of labels:  
+View -> Render by name (rdf: id)  
+search for ID  
+View -> Render by label  
+click on parent in description  
+click back button to get back to your term  
+(stupid, eh?)  
 
 
 ## MERGING
@@ -217,29 +218,24 @@ Don't forget replaced_by and alt_id tags.
 ### SAVING and COMMITTING
 ---------------
 
-Save and commit regularly. Always describe the changes you have made
-at a high level in the commit messages. It is a good idea to do a diff before committing (although the output can be hard to
-decipher, it can sometimes show you egregious errors, sometimes Protege's fault).
+Save and commit regularly. Always describe the changes you have made at a high level in the commit messages. It is a good idea to do a diff before committing (although the output can be hard to decipher, it can sometimes show you egregious errors, sometimes Protege's fault).
 
-**Important: make sure you save in functional syntax, using the same
-  prefixes as in the source file. This SHOULD be automatic (but Protege sometimes gets it wrong - one reason to do the diff).
+**Important: make sure you save in functional syntax, using the same prefixes as in the source file. This SHOULD be automatic (but Protege sometimes gets it wrong - one reason to do the diff).
 
-**Important: there is currently a bug in Protege that is being investigated (well, there are many). If protege asks you to name your merged file when you save and gives you no other option, DON'T DO IT. Quit Protege and start over. You will lose your work - another reason to save and commit in small increments.
+**Important: there is currently a bug in Protege that is being investigated (well, there are many). If Protege asks you to name your merged file when you save and gives you no other option, DON'T DO IT. Quit Protege and start over. You will lose your work - another reason to save and commit in small increments.
 
-If there are changes to the file after an svn update, Protege will ask you to reload. You may wish not to trust the reload and simply reopen Protege.
+If there are changes to the file after an SVN update, Protege will ask you to reload. You may wish not to trust the reload and simply reopen Protege.
 
-After a commit, Jenkins will check your changes to make sure they
-conform to guidelines and do not introduce any inconsistencies - an
-email will be sent to the curators list.
+After a commit, Travis will check your changes to make sure they conform to guidelines and do not introduce any inconsistencies - an email will be sent to the curators list.
 
 You can check on the build here:
-  http://build.berkeleybop.org/job/build-hp-edit/
+[https://travis-ci.org/obophenotype/human-phenotype-ontology](https://travis-ci.org/obophenotype/human-phenotype-ontology)
 
 Check for errors in the report, send an email to curators if you cannot determine what the error is.
 
 ## MIREOTING
 ---------
-Sometimes you may wish to reference a class from another ontology in the context of editing HP, and the term may not yet be mireoted. You can currently pull in a new term from GO, Uberon, Chebi, CL, PATO or PR.
+Sometimes you may wish to reference a class from another ontology in the context of editing HP, and the term may not yet be MIREOT'd. You can currently pull in a new term from GO, Uberon, Chebi, CL, PATO or PR.
 
 1. Identify the class to be included, and copy the URI (for example, look in Ontobee or open file in separate Protege instance and do control U to copy the URI). Note the superclass(es) of the class.
 
@@ -262,7 +258,7 @@ introduce unsatisfiable classes? If so, investigate them.
 For any classes you have created, are they in your ID range? Did you
 add text definitions, adding provenance information? Is the reasoner finding unintended inferred equivalent classes? Subclasses?
 
-Check the jenkins report after your commits. This should alert you to
+Check the Travis report after your commits. This should alert you to
 any of the following:
 
  * consistency problems with anatomy ontologies
