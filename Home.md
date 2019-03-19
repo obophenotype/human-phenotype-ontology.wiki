@@ -30,6 +30,6 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
   * [Design Patterns for Lab Values](Design-Patterns-for-Lab-Values)
   * [Movement](Movement)
   * [Spectra and subclasses](Spectrums-and-subclasses)
-  * [Protege and label-based editing (PATO:quality vs BFO:quality)](Protege-and-label-based-editing-(PATO:quality-vs-BFO:quality))
+  * [Protege and label-based editing (PATO:quality vs BFO:quality)](https://github.com/obophenotype/human-phenotype-ontology/wiki/Protege-and-label-based-editing-(PATO:quality-vs-BFO:quality))
   * [Restrictions for phenotype logical definitions](Restriction)
   * [Terms with identical logical definitions](IdenticalDefinition)
