@@ -16,6 +16,8 @@ Especially
 
 ## PRE-EDIT CHECKLIST
 
+### Setting your ID ranges
+
 Do you have an ID range in the idranges file (hp-idranges.owl), in
 the src/ontology/ directory)? If not, Peter, Nicole, Chris or Melissa can add one for you.
 
@@ -65,9 +67,13 @@ Finally, go to Protege->Preferences, “New Entities Metadata” tab and set "ht
 
 [[img/IDRange6.png]]
 
+### Obsolescence plugin
+
 Get Jim's awesome obsolescence plugin here:
 https://github.com/balhoff/obo-actions/downloads
 To add plugins to Protege, navigate to the application, open the application contents, navigate to contents/Resources/Java/plugins and put the jar file in there. Your plugin should be installed next time you start protege.
+
+### Elk reasoner
 
 Get Elk here:
 http://code.google.com/p/elk-reasoner/downloads/list
