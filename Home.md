@@ -33,3 +33,4 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
   * [Protege and label-based editing (PATO:quality vs BFO:quality)](https://github.com/obophenotype/human-phenotype-ontology/wiki/Protege-and-label-based-editing-(PATO:quality-vs-BFO:quality))
   * [Restrictions for phenotype logical definitions](Restriction)
   * [Terms with identical logical definitions](IdenticalDefinition)
+  * [Add new logical definitions to HPO using DOSDPs](https://github.com/obophenotype/human-phenotype-ontology/wiki/Add-new-logical-definitions-to-HPO-using-DOSDPs)
