@@ -14,3 +14,4 @@
 7. If you created a new TSV file, open your local hpo directory/src/patterns/dosdp-patterns/external.txt
 8. Copy and paste the last line
 9. Update the line to include the pattern name that for which you just created the TSV file (ie http://purl.obolibrary.org/obo/upheno/patterns-dev/abnormalBiologiaclProcessInLocation.yaml)
+10. The logical definition will be incorporated the next time the pipeline is run.
