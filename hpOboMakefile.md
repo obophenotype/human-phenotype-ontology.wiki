@@ -1,26 +1,34 @@
-# Running the Makefile
+# Running the release pipeline
 
-The travis job runs the makefile in ```src/ontology``` each time a Git commit is made. It can be useful to run the makefile locally to decipher error messages. To do so, we will need to install [owltools](https://github.com/owlcollab/owltools).
+Step 1
 
-```
-$ git clone https://github.com/owlcollab/owltools.git
-$ cd owltools
-$ ./build.sh
-```
-Assuming you have installed owltools to /my/path/owltools, then we need to makesure that the shell from which we are running the makefile can find it. The following will cd into the correct subdirectory of the HPO repository and set the path and then call make
-```
-$ cd src/ontology
-$ export PATH=${PATH}:/my/path/owltools/OWLTools-Oort/bin/:/my/path/owltools/OWLTools-Runner/bin/
-$ make
-```
-Note that you may need to set the executable flag for owltools as follows
-```
-$ cd OWLTools-Runner/bin/
-$ chmod +x owltools
-```
+get and install docker + run `docker pull obolibrary/odkfull`
 
-The following error message
-```
-[Fatal Error] :1:1: Content is not allowed in prolog.
-```
-probably indicates an error in the OBO parser.
+Go into src/ontology and run `sh run.sh make prepare_release`. 
+
+Step 2
+
+wait
+
+Step 3
+
+if something goes wrong. panic and call nico.
+
+Step 4
+
+make the release.
+
+
+Notes:
+
+Implemented a system which allows bypassing of mirroring and imports using parameters.
+
+you can now use:
+
+> sh run.sh make IMP=false prepare_release
+
+to prevent both import and mirror generation and
+
+> sh run.sh make MIR=false prepare_release
+
+to prevent mirror generation (but still recreated the imports).
