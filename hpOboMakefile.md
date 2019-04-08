@@ -2,6 +2,8 @@
 
 ### Step 1
 
+lock hp (via mailinglist)
+
 get and install docker + run `docker pull obolibrary/odkfull`
 
 Go into src/ontology and run `sh run.sh make prepare_release`. 
