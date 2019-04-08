@@ -6,6 +6,8 @@
 
 * get and install docker + run `docker pull obolibrary/odkfull`
 
+* set docker memory to ~8GB 
+
 * Go into src/ontology and run `sh run.sh make prepare_release`. 
 
 ### Step 2
