@@ -23,7 +23,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Release pipeline](Release-pipeline)
  * [Annotations](Annotations)
  * [Keeping the OWL Top Level Clean](OWLTopLevel)
- * [Creating releases of HPO](hpOboMakefile)
+ * [Creating releases of HPO](HPO-releases-with-ODK-and-github)
 
 ## Design Patterns and logical definitions
   * [General-rules-for-design-patterns](General-rules-for-design-patterns)
