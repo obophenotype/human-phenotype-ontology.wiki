@@ -1,25 +1,29 @@
 # Running the release pipeline
 
-Step 1
+### Step 1
 
 get and install docker + run `docker pull obolibrary/odkfull`
 
 Go into src/ontology and run `sh run.sh make prepare_release`. 
 
-Step 2
+### Step 2
 
 wait
 
-Step 3
+### Step 3
 
 if something goes wrong. panic and call nico.
 
-Step 4
+### Step 4
 
-make the release.
+make the release on github web.
 
 
-Notes:
+
+***
+
+
+### Notes:
 
 Implemented a system which allows bypassing of mirroring and imports using parameters.
 
