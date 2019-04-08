@@ -2,11 +2,11 @@
 
 ### Step 1
 
-lock hp (via mailinglist)
+* lock hp (via mailinglist)
 
-get and install docker + run `docker pull obolibrary/odkfull`
+* get and install docker + run `docker pull obolibrary/odkfull`
 
-Go into src/ontology and run `sh run.sh make prepare_release`. 
+* Go into src/ontology and run `sh run.sh make prepare_release`. 
 
 ### Step 2
 
