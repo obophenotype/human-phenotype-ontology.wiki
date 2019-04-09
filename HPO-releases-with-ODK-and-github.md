@@ -20,6 +20,8 @@ if something goes wrong. panic and call nico.
 
 ### Step 4
 
+push the generated files to github. ONLY DO THIS IF YOU REALLY WANT TO RELEASE! (the purl directs to the master branch)
+
 make the release on github web.
 
 
