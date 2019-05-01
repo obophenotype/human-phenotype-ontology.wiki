@@ -70,8 +70,9 @@ Finally, go to Protege->Preferences, “New Entities Metadata” tab and set "ht
 ### Obsolescence plugin
 
 Get Jim's awesome obsolescence plugin here:
-https://github.com/balhoff/obo-actions/downloads
-To add plugins to Protege, navigate to the application, open the application contents, navigate to contents/Resources/Java/plugins and put the jar file in there. Your plugin should be installed next time you start protege.
+https://github.com/balhoff/obo-actions/downloads  
+
+To add plugins to Protege, navigate to Protege in your applications, open the application contents (by right clicking and 'Show package contents'), navigate to contents/Java/plugins and put the jar file in there. Your plugin should be installed next time you start protege.
 
 ### Elk reasoner
 
