@@ -1,4 +1,4 @@
-# Editor's Guide for HPO developers
+# Editors' Guide for HPO developers
 
 # SETTING UP
 
