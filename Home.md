@@ -14,7 +14,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
 
 ## Editor Docs
  * [Embedding images in GitHub Wiki](https://github.com/obophenotype/human-phenotype-ontology/wiki/Embedding-images-in-GitHub-wiki)
- * [Editor Guide](Editor-Guide)
+ * [Editors' Guide](https://github.com/obophenotype/human-phenotype-ontology/wiki/Editors'-Guide)
  * [Add classes from external ontologies](https://github.com/obophenotype/human-phenotype-ontology/wiki/Add-classes-from-external-ontologies)
  * [Layperson synonym annotation: Best practices](Layperson-synonym-annotation)
  * [Abbreviation synonym annotation](https://github.com/obophenotype/human-phenotype-ontology/wiki/Abbreviation-synonym-annotation)
