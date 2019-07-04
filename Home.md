@@ -5,7 +5,6 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
 ## User Docs
  * [How to make a good term request](How-to-make-a-good-term-request)
  * [What makes up a good HPO term?](What-makes-up-a-good-HPO-term%3F)
- * [General definitions-Needs to go where ever patternization stuff goes](General-definitions)
  * [Bundled terms](Bundled-terms)
  * [Topic Specific Rules](https://github.com/obophenotype/human-phenotype-ontology/wiki/Topic-Specific-Rules)
  
@@ -26,6 +25,7 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
 
 ## Design Patterns and logical definitions
   * [General-rules-for-design-patterns](General-rules-for-design-patterns)
+  * [General definitions-(English language)](General-definitions)
   * [Design Patterns for Lab Values](Design-Patterns-for-Lab-Values)
   * [Movement](Movement)
   * [Spectra and subclasses](Spectrums-and-subclasses)
