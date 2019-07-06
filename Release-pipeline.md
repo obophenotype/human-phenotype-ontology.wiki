@@ -1,11 +1,39 @@
-## Plan to move releases to GitHub.:
+First, make sure that you have the latest ODK installed:
 
-See the [PATO README-editors](https://github.com/pato-ontology/pato/blob/master/src/ontology/README-editors.md) for an example of a github release pipeline. See also [pato releases](https://github.com/pato-ontology/pato/releases)
+```
+docker pull obolibrary/odkfull
+```
 
-See also [this post](https://douroucouli.wordpress.com/2015/12/16/creating-an-ontology-project-an-update/) for how to generate a github project from scratch. I don't recommend doing that here, but it is informative to run this in a sandbox and examine the results.
+To run the full release pipeline (this includes imports):
 
-* Change Makefile to include a release step that places hp.{obo,owl} in the github top level
-* Switch from releasing on hudson to manual releases in github
-* Update README-editors.md
-* pdate [hp.yml](https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/hp.yml)
-* Retrospectively make releases for some subset of previous versionIRIs that are out there?
+```
+cd src/ontology
+sh run.sh make prepare_release
+```
+
+This command will produce hp.owl and hp.obo and copy it onto the top level of the hp repository.
+
+To reduce avoid imports being recreated, you can and a parameter as follows:
+
+```
+cd src/ontology
+sh run.sh make IMP=false prepare_release
+```
+
+If you instead want to merely avoid the dependent ontologies to be downloaded again, you can run:
+
+```
+cd src/ontology
+sh run.sh make MIR=false prepare_release
+```
+Using IMP=false implies MIR=false.
+
+
+Running the test pipeline locally (not the release pipeline):
+
+```
+cd src/ontology
+sh run.sh make test
+```
+
+Note that this does not execute the full Travis test pipeline (which involves many more custom checks). 
