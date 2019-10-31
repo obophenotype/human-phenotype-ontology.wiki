@@ -12,7 +12,7 @@
 
 * `cd src/ontology` 
 
-* `sh run.sh make PAT=false prepare_release >> log.txt` (PAT param avoids generation of definitions.owl - this is generated separately)
+* `sh run.sh make prepare_release >> log.txt`
 
 ### Step 2
 
