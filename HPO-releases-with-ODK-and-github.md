@@ -1,28 +1,30 @@
 # Running the release pipeline
 
+### Preparation 
+
+* get and install docker + set docker memory to ~8GB 
+
 ### Step 1
 
 * lock hp (via mailinglist)
 
-* get and install docker + run `docker pull obolibrary/odkfull`
-
-* set docker memory to ~8GB 
+* run `docker pull obolibrary/odkfull`
 
 * Go into src/ontology and run `sh run.sh make prepare_release`. 
 
 ### Step 2
 
-wait
+ ... wait ...
 
 ### Step 3
 
-if something goes wrong. panic and call nico.
+if something goes wrong. panic and call seb or nico.
 
 ### Step 4
 
-push the generated files to github. ONLY DO THIS IF YOU REALLY WANT TO RELEASE! (the purl directs to the master branch)
+Push the generated files to github. ONLY DO THIS IF YOU REALLY WANT TO RELEASE! (the purl directs to the master branch)
 
-make the release on github web.
+make the release on github web interface
 
 
 
