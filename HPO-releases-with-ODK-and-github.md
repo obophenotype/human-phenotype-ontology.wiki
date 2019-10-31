@@ -8,9 +8,11 @@
 
 * lock hp (via mailinglist)
 
-* run `docker pull obolibrary/odkfull`
+* `docker pull obolibrary/odkfull`
 
-* `cd src/ontology` then call `sh run.sh make prepare_release >> log.txt`. 
+* `cd src/ontology` 
+
+* `sh run.sh make prepare_release >> log.txt`. 
 
 ### Step 2
 
