@@ -10,7 +10,7 @@
 
 * run `docker pull obolibrary/odkfull`
 
-* Go into src/ontology and run `sh run.sh make prepare_release`. 
+* `cd src/ontology` then call `sh run.sh make prepare_release >> log.txt`. 
 
 ### Step 2
 
