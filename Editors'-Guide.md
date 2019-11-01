@@ -110,7 +110,7 @@ Switch on the Elk reasoner (see how to get plugins above). If you are making cha
 1. Under annotations, add definition, click OK
 1. Annotation on definition (see below)
 1. database_cross_reference
-1. dbxref: Your ORCID (if you do not have an ORCID, sign up here: [https://orcid.org/](https://orcid.org/))
+1. dbxref: Your ORCID (if you do not have an ORCID, sign up here: [https://orcid.org/](https://orcid.org/)). ORCIDs should be in CURIE format, ie ORCID:0000-0001-5208-3432
 1. Under annotations, add synonyms, if necessary (has_exact_synonym, etc). If applicable, mark the synonyms as an [abbreviation](https://github.com/obophenotype/human-phenotype-ontology/wiki/Abbreviation-synonym-annotation) or [layperson term](https://github.com/obophenotype/human-phenotype-ontology/wiki/Layperson-synonym-annotation).
 
 ### Save
