@@ -24,9 +24,15 @@ if something goes wrong. panic and call seb or nico.
 
 ### Step 4
 
+* Semantic diff: `sh run.sh robot diff --left ../../hp.owl --right-iri http://purl.obolibrary.org/obo/hp.owl -o hp_robot_diff.txt`
+
+
+### Step 5
+
 Push the generated files to github. ONLY DO THIS IF YOU REALLY WANT TO RELEASE! (the purl directs to the master branch)
 
 make the release on github web interface
+
 
 
 
