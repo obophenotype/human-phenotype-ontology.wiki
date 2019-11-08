@@ -34,7 +34,13 @@ Push the generated files to github. ONLY DO THIS IF YOU REALLY WANT TO RELEASE! 
 make the release on github web interface
 
 
+### Step 6
 
+announce:
+* monarch-list
+* hpo-list
+* twitter
+* hpo-web
 
 ***
 
