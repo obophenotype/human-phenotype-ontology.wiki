@@ -1,0 +1,1 @@
+`sh run.sh make imports/go_import.owl`
