@@ -9,4 +9,9 @@ Now you can use this term for example to construct EQ definitions. The next time
 
 [[img/AddingClasses.png]]
 
-  
+If you want to refresh the import yourself (this may be necessary to pass the travis tests), and you have the ODK installed, you can run the following command (using go as an example):
+
+```
+cd src/ontology
+sh run.sh make PAT=false imports/go_import.owl
+```
