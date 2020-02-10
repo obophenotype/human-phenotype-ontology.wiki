@@ -33,6 +33,6 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
   * [Restrictions for phenotype logical definitions](Restriction)
   * [Terms with identical logical definitions](IdenticalDefinition)
   * [Add new logical definitions to HPO using DOSDPs](https://github.com/obophenotype/human-phenotype-ontology/wiki/Add-new-logical-definitions-to-HPO-using-DOSDPs)
-  * [SOP: Adding an EQ definition](https://github.com/obophenotype/upheno/wiki/SOP:-Adding-an-EQ-definition)
+  * [SOP: Adding an EQ definition](https://github.com/obophenotype/upheno/wiki/SOP:-Adding-an-EQ-definition-(currently-OBSOLETE))
   * [Generate import](Imports)
 
