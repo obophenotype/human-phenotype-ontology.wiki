@@ -61,7 +61,7 @@ to prevent mirror generation (but still recreated the imports).
 
 
 
-From Nico:
+**From Nico:**
 
 First, make sure that you have the latest ODK installed:
 
