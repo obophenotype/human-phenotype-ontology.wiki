@@ -18,7 +18,6 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Abbreviation synonym annotation](https://github.com/obophenotype/human-phenotype-ontology/wiki/Abbreviation-synonym-annotation)
  * [Term Obsoletion](Obsoletion)
  * [Numerical synonyms](Numerical-synonyms)
- * [Release pipeline](Release-pipeline)
  * [Annotations](Annotations)
  * [Keeping the OWL Top Level Clean](OWLTopLevel)
  * [Creating releases of HPO](HPO-releases-with-ODK-and-github)
