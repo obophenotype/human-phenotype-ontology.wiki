@@ -12,7 +12,9 @@
 
 * `cd src/ontology` 
 
-* `sh run.sh make prepare_release hpo_diff -B >> log.txt`. not anymore: `sh run.sh make prepare_release >> log.txt`
+* `sh run.sh make prepare_release hpo_diff -B >> log.txt`. 
+
+  (not anymore: `sh run.sh make prepare_release >> log.txt`)
 
 ### Step 2
 
