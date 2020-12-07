@@ -33,13 +33,15 @@ if something goes wrong. panic and call seb or nico.
 
 Push the generated files to github. ONLY DO THIS IF YOU REALLY WANT TO RELEASE! (the purl directs to the master branch)
 
+### Step 6
 make the release on github web interface
 
-### Step 6
+### Step 7
+
 
 run the HPO-annotation jobs on jenkins
 
-### Step 7
+### Step 8
 
 announce:
 * monarch-list
