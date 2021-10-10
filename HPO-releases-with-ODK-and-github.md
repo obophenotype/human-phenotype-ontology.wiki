@@ -10,6 +10,8 @@
 
 * `docker pull obolibrary/odkfull`
 
+* `git pull` in hpo folder
+
 * `cd src/ontology` 
 
 * `sh run.sh make prepare_release hpo_diff -B >> log.txt`
