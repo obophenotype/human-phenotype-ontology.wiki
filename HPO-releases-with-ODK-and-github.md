@@ -35,17 +35,16 @@ if something goes wrong. panic and call seb or nico.
 Push the generated files to github. ONLY DO THIS IF YOU REALLY WANT TO RELEASE! (the purl directs to the master branch)
 
 ### Step 6
-make the release on github web interface
+run the HPO-annotation jobs locally (because jenkins isn't working anymore)
 
 ### Step 7
 
-run the HPO-annotation jobs locally (because jenkins isn't working anymore)
+make the release on github web interface
+
+!!Append the annotation files from step 6 to the github release!!
 
 ### Step 8
 
-Append the annotation files to the github release
-
-### Step 9
 
 announce:
 * monarch-list
