@@ -16,7 +16,6 @@
 
 * `sh run.sh make prepare_release hpo_diff -B >> log.txt`
 
-  (not anymore: `sh run.sh make prepare_release >> log.txt`)
 
 ### Step 2
 
@@ -40,8 +39,7 @@ make the release on github web interface
 
 ### Step 7
 
-
-run the HPO-annotation jobs on jenkins
+run the HPO-annotation jobs locally (because jenkins isn't working anymore)
 
 ### Step 8
 
