@@ -43,6 +43,10 @@ run the HPO-annotation jobs locally (because jenkins isn't working anymore)
 
 ### Step 8
 
+Append the annotation files to the github release
+
+### Step 9
+
 announce:
 * monarch-list
 * hpo-list
