@@ -77,6 +77,12 @@ Installing ELK:
   * ~/.Protege/plugins (note this is usually hidden from finder, but you can see it in the terminal) or
   * Go to Protege in **Applications** (Finder), right click, 'Show package contents' -> Java -> plugins
 
+## New entities metadata
+
+1) annotate new entities with creator
+2) Use http://www.geneontology.org/formats/oboInOwl#created_by
+3) Creator value: user ORCID (enter you ORCID id under User!)
+4) Annotate new entities with data/time - http://purl.org/dc/elements/1.1/date
 
 
 ## GETTING STARTED
