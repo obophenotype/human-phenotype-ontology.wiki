@@ -62,9 +62,6 @@ Finally, go to Protege->Preferences, “New Entities Metadata” tab and set "ht
 
 [[img/IDRange6.png]]
 
-### Obsolescence plugin
-
-Get Jim's awesome obsolescence is automatically installed with Protege 5.5. If you do not see it, you can install through the Protege `Check for plugins...` menu. 
 
 ### Elk reasoner
 
@@ -81,9 +78,12 @@ Installing ELK:
 
 1) annotate new entities with creator
 2) Use http://www.geneontology.org/formats/oboInOwl#created_by
+3) Creator property Add http://purl.org/dc/terms/contributor
 3) Creator value: user ORCID (enter you ORCID id under User!)
-4) Annotate new entities with data/time - http://purl.org/dc/elements/1.1/date
+4) Annotate new entities with data/time - Date property Add http://purl.org/dc/terms/date
+    Date value format Select ISO-8601
 
+    
 
 ## GETTING STARTED
 
