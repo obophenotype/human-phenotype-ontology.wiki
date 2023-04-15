@@ -77,8 +77,8 @@ Installing ELK:
 ## New entities metadata
 
 1) annotate new entities with creator
-2) Use http://www.geneontology.org/formats/oboInOwl#created_by
-3) Creator property Add http://purl.org/dc/terms/contributor
+2) Use  http://purl.org/dc/terms/creator
+3) Creator property Add  http://purl.org/dc/terms/creator
 3) Creator value: user ORCID (enter you ORCID id under User!)
 4) Annotate new entities with data/time - Date property Add http://purl.org/dc/terms/date
     Date value format Select ISO-8601
@@ -97,8 +97,6 @@ git pull
 ~~~
 
 Then, open the file hp-edit.owl in Protege
-
-NOTE: If you get an error in the opening that says "org.xml.sax.SAXParseException: XML document structures must start and end within the same entity." this is an error in reading files from the web. Don't worry about it, just simply wait a few minutes and try again with a fresh opening of Protege.
 
 Switch on the Elk reasoner (see how to get plugins above). If you are making changes, be sure to synchronize the reasoner.
 
