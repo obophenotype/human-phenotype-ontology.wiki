@@ -58,9 +58,7 @@ Protege should then remember your last used ID on the computer you are currently
 
 (You can ignore this if you do not intend to create new classes)
 
-Finally, go to Protege->Preferences, “New Entities Metadata” tab and set "http://www.geneontology.org/formats/oboInOwl#created_by”. This will ensure that we are all using the same tag to get credit for making new terms.  
-
-[[img/IDRange6.png]]
+Finally, go to Protege->Preferences, “New Entities Metadata” tab and set "http://purl.org/dc/terms/creator”. This will ensure that we are all using the same tag to get credit for making new terms.  
 
 
 ### Elk reasoner
