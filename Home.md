@@ -21,9 +21,10 @@ The HPO provides an ontology to describe and annotate the phenotypic manifestati
  * [Annotations](Annotations)
  * [Keeping the OWL Top Level Clean](OWLTopLevel)
  * [Creating releases of HPO](HPO-releases-with-ODK-and-github)
- * [UK Spelling Synonym Generation Pipeline](https://github.com/obophenotype/human-phenotype-ontology/wiki/UK-Spelling-Synonym-generation-pipeline)
+ * [UK Spelling Synonym Generation Pipeline](UK-Spelling-Synonym-generation-pipeline)
  * [Running QC locally](Run-QC-locally)
  * [Turn ontology into TSV that can be used to create seperate NTRs](Turn-ontology-into-TSV-that-can-be-used-to-create-seperate-NTRs)
+ * [GitHub stats](GitHub-stats)
 ## Design Patterns and logical definitions
   * [General-rules-for-design-patterns](General-rules-for-design-patterns)
   * [General definitions-(English language)](General-definitions)
