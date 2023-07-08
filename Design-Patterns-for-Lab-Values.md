@@ -1,5 +1,12 @@
 # Design Patterns for Lab Values
 
+
+## Urine levels
+The concentration of X in the urine, normalized for urine concentration, is below the lower limit of normal.
+
+
+## Logical design patterns
+
 We are still working out the optimal design patterns to computationally define lab values. In essence, there are two main ways of referring to the items that are being measured by lab tests.
 
  1. Activity (e.g., GO:0070186 ! growth hormone activity)
