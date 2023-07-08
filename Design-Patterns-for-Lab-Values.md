@@ -3,7 +3,7 @@
 
 ## Urine levels
 The concentration of X in the urine, normalized for urine concentration, is below the lower limit of normal.
-
+The concentration of X in the urine, normalized for urine concentration, is above the upper limit of normal.
 
 ## Logical design patterns
 
